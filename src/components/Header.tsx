@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { Menu, X, Home, CalendarDays, BarChart3, Users, Play, Radio, Mail, Youtube } from "lucide-react";
 import { Logo } from "./Logo";
 import { Socials } from "./Socials";
+import { LangSwitch } from "./LangSwitch";
 import { nav, RESERVATION_HREF, YOUTUBE_URL } from "@/data/site";
 
 const icons = [Home, CalendarDays, BarChart3, Users, Play, Radio, Mail];
@@ -44,10 +45,11 @@ export function Header() {
                 {n.label}
               </Link>); })}
           </nav>
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2 sm:gap-3">
             <Socials className="hidden xl:flex" />
             <a href={YOUTUBE_URL} target="_blank" rel="noopener noreferrer" className="btn btn-yt hidden !px-4 !py-2.5 lg:inline-flex gap-2"><Youtube size={16} />YouTube</a>
-            <Link href={RESERVATION_HREF} className="btn btn-gold !px-4 !py-2.5 text-[11px] lg:!px-5">Réserver</Link>
+            <LangSwitch />
+            <Link href={RESERVATION_HREF} className="btn btn-gold !px-3.5 !py-2.5 text-[11px] sm:!px-4 lg:!px-5">Réserver</Link>
           </div>
         </div>
       </header>
