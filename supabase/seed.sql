@@ -40,21 +40,21 @@ update public.players set wins=1, losses=0, photo='/img/players/kieran.webp' whe
 update public.players set wins=1, losses=1, photo='/img/players/kenny-brown.webp' where slug='kenny-brown';
 update public.players set wins=0, losses=1, photo='/img/players/tiegbe-bamba.webp' where slug='tiegbe-bamba';
 update public.players set wins=0, losses=1, photo='/img/players/chris.webp' where slug='chris';
-update public.players set wins=1, losses=0, photo='/img/players/adama.webp' where slug='adama';
+update public.players set wins=0, losses=0, other_source='Top Hoops', other_wins=2, other_losses=0, photo='/img/players/adama.webp' where slug='adama';
 update public.players set wins=1, losses=1, photo='/img/players/leian.webp' where slug='leian';
 update public.players set wins=0, losses=0, photo='/img/players/bryan-pamba.webp' where slug='bryan-pamba';
 update public.players set wins=0, losses=0, photo='/img/players/yanis.webp' where slug='yanis';
 update public.players set wins=0, losses=0, other_source='Top Hoops', other_wins=2, other_losses=1, photo='/img/players/curtis.webp' where slug='curtis';
 update public.players set wins=0, losses=0, photo='/img/players/imran.webp' where slug='imran';
-update public.players set wins=0, losses=0, other_source='Top Hoops', other_wins=3, other_losses=0, photo='/img/players/desmo.webp' where slug='desmo';
+update public.players set wins=0, losses=0, other_source='Top Hoops', other_wins=4, other_losses=0, photo='/img/players/desmo.webp' where slug='desmo';
 update public.players set wins=0, losses=0, photo='/img/players/dani.webp' where slug='dani';
 update public.players set wins=0, losses=0, photo='/img/players/matthias.webp' where slug='matthias';
-update public.players set wins=0, losses=1, photo='/img/players/aurelien.webp' where slug='aurelien';
+update public.players set wins=0, losses=1, other_source='Top Hoops', other_wins=0, other_losses=1, photo='/img/players/aurelien.webp' where slug='aurelien';
 update public.players set wins=1, losses=0, other_source=null, other_wins=null, other_losses=null, photo='/img/players/sebastien.webp' where slug='sebastien';
 delete from public.rankings;
 insert into public.rankings (division,player_slug,position,wins,losses,champion) values ('Middleweight','samuel-marwakal',1,3,1,true),('Middleweight','kieran',2,1,0,false),('Middleweight','kenny-brown',3,1,1,false),('Lightweight','adama',4,1,0,false),('Lightweight','sebastien',5,1,0,false),('Lightweight','leian',6,1,1,false),('Middleweight','bryan-pamba',7,0,0,false),('Lightweight','yanis',8,0,0,false),('Lightweight','curtis',9,0,0,false),('Lightweight','imran',10,0,0,false),('Heavyweight','desmo',11,0,0,false),('Middleweight','dani',12,0,0,false),('Middleweight','matthias',13,0,0,false),('Heavyweight','tiegbe-bamba',14,0,1,false),('Heavyweight','chris',15,0,1,false),('Heavyweight','aurelien',16,0,1,false);
 
 insert into public.admin_users (email) values ('theballinleague1v1@gmail.com') on conflict do nothing;
 
-update public.players set wins=2, losses=0, other_source='Top Hoops', other_wins=1, other_losses=1 where slug='samuel-marwakal';
+update public.players set wins=2, losses=0, other_source='Top Hoops', other_wins=1, other_losses=2 where slug='samuel-marwakal';
 update public.events set date_label='4 juillet 2026' where slug='tbl-01';

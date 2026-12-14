@@ -80,7 +80,11 @@ export const getSiteData = cache(async (): Promise<SiteData> => {
   const rankings: RankEntry[] = (r ?? []).map((x) => ({ slug: x.player_slug, wins: x.wins, losses: x.losses, ...(x.champion ? { champion: true } : {}) }));
   return {
     ...base,
-    players: p.map(toPlayer).map(hd),
+    // Les bilans (TBL / Top Hoops) viennent du code : un résultat se met à jour par un simple push, sans toucher à la base.
+    players: p.map(toPlayer).map((pl) => {
+      const s = staticPlayers.find((x) => x.slug === pl.slug);
+      return hd({ ...pl, ...(s?.tblRecord ? { tblRecord: s.tblRecord } : {}), ...(s?.otherRecord ? { otherRecord: s.otherRecord } : {}) });
+    }),
     matches: m && m.length ? m.map(toMatch) : staticMatches,
     events: e && e.length ? e.map(toEvent) : staticEvents,
     rankings: rankings.length ? [...rankings, ...staticRankings.filter((e) => guests[e.slug] && !rankings.some((x) => x.slug === e.slug))] : staticRankings,

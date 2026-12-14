@@ -9,6 +9,7 @@ import type { MatchLine, RankEntry } from "@/types";
 const TBC = "Adversaire à confirmer";
 export const history: Record<string, MatchLine[]> = {
   "samuel-marwakal": [
+    { vs: "Stanley", result: "D", platform: "Top Hoops", score: "32–29" },
     { vs: "Yvad", result: "V", platform: "Top Hoops", score: "30–28" },
     { vs: "Prince", result: "D", platform: "Top Hoops" },
     { vs: "Tiegbe", vsSlug: "tiegbe-bamba", result: "V", platform: "TBL" },
@@ -22,6 +23,7 @@ export const history: Record<string, MatchLine[]> = {
   kieran: [{ vs: "Chris", vsSlug: "chris", result: "V", platform: "TBL" }],
   chris: [{ vs: "Keran", vsSlug: "kieran", result: "D", platform: "TBL" }],
   desmo: [
+    { vs: "Aurélien", vsSlug: "aurelien", result: "V", platform: "Top Hoops", score: "30–12" },
     { vs: TBC, result: "V", platform: "Top Hoops" },
     { vs: "Monkey", result: "V", platform: "Top Hoops" },
     { vs: "Curtis", vsSlug: "curtis", result: "V", platform: "Top Hoops" },
@@ -30,7 +32,14 @@ export const history: Record<string, MatchLine[]> = {
     { vs: "Desmo", vsSlug: "desmo", result: "D", platform: "Top Hoops" },
     { vs: "Joedoff", result: "V", platform: "Top Hoops" },
   ],
-  adama: [{ vs: "YBK", result: "V", platform: "Top Hoops", score: "30–23" }],
+  adama: [
+    { vs: "Christopher", result: "V", platform: "Top Hoops", score: "30–24" },
+    { vs: "YBK", result: "V", platform: "Top Hoops", score: "30–23" },
+  ],
+  aurelien: [
+    { vs: "Desmo", vsSlug: "desmo", result: "D", platform: "Top Hoops", score: "30–12" },
+    { vs: TBC, result: "D", platform: "TBL" },
+  ],
   sebastien: [{ vs: "Stanley", result: "V", platform: "Top Hoops" }],
   willis: [{ vs: "Kenny Brown", vsSlug: "kenny-brown", result: "D", platform: "TBL" }],
   clarence: [{ vs: TBC, result: "V", platform: "TBL" }],

@@ -5,11 +5,11 @@ import type { RankEntry } from "@/types";
  * Totaux = TBL + Top Hoops (détail dans history.ts). Toute modification est à valider par l'équipe TBL.
  */
 export const rankings: RankEntry[] = [
-  { slug: "samuel-marwakal", wins: 3, losses: 1 },
+  { slug: "samuel-marwakal", wins: 3, losses: 2 },
   { slug: "kieran", wins: 1, losses: 0 },
   { slug: "kenny-brown", wins: 1, losses: 1 },
-  { slug: "desmo", wins: 3, losses: 0 },
-  { slug: "adama", wins: 1, losses: 0 },
+  { slug: "desmo", wins: 4, losses: 0 },
+  { slug: "adama", wins: 2, losses: 0 },
   { slug: "sebastien", wins: 1, losses: 0 },
   { slug: "clarence", wins: 1, losses: 0 },
   { slug: "leian", wins: 1, losses: 1 },
@@ -21,7 +21,7 @@ export const rankings: RankEntry[] = [
   { slug: "matthias", wins: 0, losses: 0 },
   { slug: "tiegbe-bamba", wins: 0, losses: 1 },
   { slug: "chris", wins: 0, losses: 1 },
-  { slug: "aurelien", wins: 0, losses: 1 },
   { slug: "willis", wins: 0, losses: 1 },
   { slug: "lenny", wins: 0, losses: 1 },
+  { slug: "aurelien", wins: 0, losses: 2 },
 ];
